@@ -11,7 +11,7 @@ import { useDebounce } from './hooks/useDebounce';
 import { useInfiniteScroll } from './hooks/useInfiniteScroll';
 import { MyFilter } from './utils/helpers';
 
-const POPULAR_SEARCHES = ['batman', 'star wars', 'marvel', 'disney', 'action'];
+const POPULAR_SEARCHES = ['Now Playing', 'Popular', 'Top Rated', 'Upcoming', 'action'];
 function App() {
   const [movies, setMovies] = useState([]);
   const [loading, setLoading] = useState(false);
